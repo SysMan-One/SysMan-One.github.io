@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Эмулятор сервера HP Integrity (Itanium 2): OpenVMS I64 V8.4 загружается без изменений.">
+<title>IA64Emu - StarLet Squad</title>
+<link rel="alternate" hreflang="ru" href="../projects/ia64emu.html">
+<link rel="alternate" hreflang="en" href="../en/projects/ia64emu.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">StarLet Squad</a>
+<nav><a href="../index.html#flagships">Флагманы</a><a href="../index.html#ecosystem">Экосистема</a><a href="../open.html">Открытые проекты</a><a href="../about.html">О проекте</a><a class="lang" href="../en/projects/ia64emu.html" hreflang="en" lang="en">English</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../index.html">Главная</a> / IA64Emu</p>
+<section class="hero" style="padding-top:20px">
+<div><span class="tag">экосистема</span> <span class="tag">Эмуляция</span></div>
+<h1>IA64Emu</h1>
+<p>Эмулятор сервера HP Integrity (Itanium 2): OpenVMS I64 V8.4 загружается без изменений.</p>
+</section>
+<table>
+<tr><th>Версия</th><td>X.01-05 (1.5.0)</td></tr>
+<tr><th>Статус</th><td>Активная разработка</td></tr>
+<tr><th>Платформы</th><td>Linux x86-64 и AArch64 (с JIT на обоих), glibc 2.34 и новее</td></tr>
+<tr><th>Лицензия</th><td>Freeware для некоммерческого использования (EULA), только двоичные комплекты</td></tr>
+<tr><th>Для кого</th><td>Тем, кто хочет запускать OpenVMS I64 без железа Itanium: энтузиастам, разработчикам и сопровождающим старого ПО.</td></tr>
+</table>
+<h2>Что это</h2><p>IA64Emu - системный эмулятор сервера HP Integrity с процессорами Intel Itanium 2, написанный на C. OpenVMS I64 V8.4 загружается и работает на нём без изменений; установка с собственного образа DVD (ISO) на пустой диск тоже работает.</p><p>Прошивка (EFI, SAL, PAL, FPSWA) - собственная, написана на C: прошивка HP или Intel не нужна и не поставляется.</p><p>Смоделированы: машины rx2660 и rx8640 (1-4 ячейки), от 1 до 32 процессоров Itanium 2 (9040, 9140M/N, 9150M/N), диски на LSI SAS1068 или LSI 53C1030 (до 8), привод CD/DVD для ISO-файлов, до четырёх сетевых адаптеров Intel 82540EM, консоль OPA0 на TCP, USB. Есть контрольные точки, VMScluster вместе с узлами AlphaEmu и транслятор гостевого кода (JIT), включённый по умолчанию.</p>
+<h2>Зачем</h2><p>Сохранить работоспособными системы на OpenVMS I64, когда серверы Integrity кончились. Проект не связан с HPE, VMS Software или Intel; OpenVMS, её носители и лицензии (PAK) пользователь получает у их владельцев сам.</p>
+<h2>Quick start <small class="tag">Установка и запуск (от root)</small></h2>
+<pre><code>sha256sum -c IA64Emu-X.01-05-x86_64.tar.gz.sha256      # на AArch64 - aarch64 вместо x86_64
+tar xzf IA64Emu-X.01-05-x86_64.tar.gz &amp;&amp; cd IA64Emu-X.01-05-x86_64
+./install.sh                                            # в /opt/ia64emu
+cp /opt/ia64emu/samples/ia64emu.cfg /srv/i64/i64.cfg    # disk.0 = ваш образ диска OpenVMS I64 V8.4
+/opt/ia64emu/bin/yaia64emu /srv/i64/i64.cfg 2&gt;/srv/i64/i64.log &amp;
+telnet 127.0.0.1 4031                                   # консоль OPA0</code></pre>
+<p class="src">Источник: yaIA64Emu/README.md; подробно - руководство пользователя (doc/ia64emu_users_guide_ru.pdf в комплекте)</p>
+<h2>Скачать</h2><p>Двоичные комплекты для Linux x86_64 и aarch64 (.tar.gz, .sha256, подпись minisign тем же ключом, что у AlphaEmu) - в <a href="https://github.com/SysMan-One/yaIA64Emu/releases">Releases на GitHub</a> и в Packages на GitLab.</p>
+<h2>Исходники и ссылки</h2><ul><li><a href="https://github.com/SysMan-One/yaIA64Emu">Комплекты и Releases (GitHub)</a></li><li><a href="https://github.com/SysMan-One/yaIA64Emu/releases">Releases</a></li><li><a href="https://gitlab.com/SysMan-One/yaIA64Emu">Комплекты (GitLab)</a></li></ul>
+
+</main>
+<footer><div class="wrap">Freeware-проекты StarLet Squad и Ruslan R. Laishev (AKA: BadAss SysMan). Все названия продуктов принадлежат их владельцам. <a href="../about.html">Условия и обратная связь</a>.</div></footer>
+</body>
+</html>
