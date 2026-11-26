@@ -23,17 +23,17 @@
 <p>Нано-утилита: TCP/UDP-сокеты системы со счётчиками байт и пакетов.</p>
 </section>
 <table>
-<tr><th>Версия</th><td>X-03-00</td></tr>
+<tr><th>Версия</th><td>X.04-00</td></tr>
 <tr><th>Статус</th><td>Поддерживается</td></tr>
 <tr><th>Платформы</th><td>Linux</td></tr>
 <tr><th>Лицензия</th><td>Apache License 2.0</td></tr>
 <tr><th>Для кого</th><td>Администраторам сети, которым нужен снимок или монитор сокетов с выбором по критериям.</td></tr>
 </table>
-<h2>Что это</h2><p>Инвентарь читается из /proc/net/{tcp,tcp6,udp,udp6}, счётчики - из NETLINK_SOCK_DIAG (на ядре без CONFIG_INET_DIAG в столбцах будет n/a). Команды: SHOW (один снимок), MONITOR (обновление до Ctrl-C), HELP. Квалификаторы можно сокращать, вводить через / или --.</p>
+<h2>Что это</h2><p>Инвентарь читается из /proc/net/{tcp,tcp6,udp,udp6}, счётчики - из NETLINK_SOCK_DIAG (на ядре без CONFIG_INET_DIAG в столбцах будет n/a). Без глагола: skshow с квалификаторами показывает один снимок, /CONTINUOUS (/CONT) обновляет таблицу до Ctrl-C, skshow HELP - справка. Квалификаторы можно сокращать, вводить через / или --.</p>
 <h2>Зачем</h2><p>Видеть, кто и сколько передаёт, не собирая ss и netstat вручную.</p>
 <h2>Quick start <small class="tag">Использование</small></h2>
-<pre><code>skshow SHOW
-skshow MONITOR
+<pre><code>skshow /state=listen /proto=tcp
+skshow /cont /interval=2
 skshow HELP</code></pre>
 <p class="src">Источник: skshow/README.md; сборка требует StarLet и HELP</p>
 <h2>Скачать</h2><p>Пакеты .deb (amd64, arm64), исходники .tar.gz и подписанный SHA256SUMS - в <a href="https://github.com/SysMan-One/skshow/releases">Releases на GitHub</a>; зеркала исходников - GitLab и Codeberg.</p>

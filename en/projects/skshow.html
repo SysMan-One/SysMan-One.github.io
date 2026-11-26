@@ -23,17 +23,17 @@
 <p>A nano utility: the TCP/UDP sockets of the system with byte and packet counters.</p>
 </section>
 <table>
-<tr><th>Version</th><td>X-03-00</td></tr>
+<tr><th>Version</th><td>X.04-00</td></tr>
 <tr><th>Status</th><td>Maintained</td></tr>
 <tr><th>Platforms</th><td>Linux</td></tr>
 <tr><th>Licence</th><td>Apache License 2.0</td></tr>
 <tr><th>For whom</th><td>Network administrators who need a snapshot or a monitor of sockets chosen by criteria.</td></tr>
 </table>
-<h2>What it is</h2><p>The inventory is read from /proc/net/{tcp,tcp6,udp,udp6}, the counters from NETLINK_SOCK_DIAG (on a kernel without CONFIG_INET_DIAG the columns say n/a). Commands: SHOW (one snapshot), MONITOR (refreshed until Ctrl-C), HELP. Qualifiers may be abbreviated and given with / or --.</p>
+<h2>What it is</h2><p>The inventory is read from /proc/net/{tcp,tcp6,udp,udp6}, the counters from NETLINK_SOCK_DIAG (on a kernel without CONFIG_INET_DIAG the columns say n/a). No verbs: skshow with qualifiers shows one snapshot, /CONTINUOUS (/CONT) refreshes the table until Ctrl-C, skshow HELP is the help. Qualifiers may be abbreviated and given with / or --.</p>
 <h2>Why</h2><p>To see who sends how much without putting ss and netstat together by hand.</p>
 <h2>Quick start <small class="tag">Usage</small></h2>
-<pre><code>skshow SHOW
-skshow MONITOR
+<pre><code>skshow /state=listen /proto=tcp
+skshow /cont /interval=2
 skshow HELP</code></pre>
 <p class="src">Source: skshow/README.md; the build needs StarLet and HELP</p>
 <h2>Download</h2><p>Packages .deb (amd64, arm64), sources .tar.gz and a signed SHA256SUMS are in <a href="https://github.com/SysMan-One/skshow/releases">Releases on GitHub</a>; source mirrors: GitLab and Codeberg.</p>
