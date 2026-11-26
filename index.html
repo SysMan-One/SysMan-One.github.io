@@ -18,7 +18,7 @@
 <main class="wrap">
 <section class="hero">
 <h1>Свободные программы для тех, кто ценит маленькое, понятное и проверяемое.</h1>
-<p>Эмулятор DEC Alpha, на котором загружается OpenVMS, прокси-сервер для маленьких Linux-устройств, шлюз MODBUS и экосистема утилит вокруг них: сеть, резервные копии, редакторы, библиотеки. Исходный код открыт, документация по-русски и по-английски.</p>
+<p>Эмуляторы DEC Alpha и HP Integrity (Itanium 2), на которых загружается OpenVMS, MSCP-сервер дисков для узлов OpenVMS на Linux, прокси-сервер для маленьких Linux-устройств, шлюз MODBUS и экосистема утилит вокруг них: сеть, резервные копии, редакторы, библиотеки. Исходный код большинства проектов открыт, документация по-русски и по-английски.</p>
 </section>
 <h2 id="flagships">Флагманы</h2>
 <div class="flags"><article class="card flag">
@@ -34,25 +34,25 @@
 <div class="meta"><span>Активная разработка</span><span>Linux x86-64 и AArch64 (с JIT на обоих), glibc 2.34 и новее</span><span>Freeware для некоммерческого использования (EULA), только двоичные комплекты</span></div>
 <div class="links"><a href="projects/ia64emu.html">Подробнее</a> <a href="https://github.com/SysMan-One/yaIA64Emu">Комплекты и Releases (GitHub)</a></div>
 </article><article class="card flag">
-<div><span class="tag flagt">флагман</span> <span class="tag">Сеть</span></div>
+<div><span class="tag flagt">флагман</span> <span class="tag">OpenVMS</span> <span class="tag">вокруг AlphaEmu</span></div>
+<h3><a href="projects/mscp-hub.html">MSCP-Hub</a></h3>
+<p class="one">MSCP-сервер дисков для узлов OpenVMS, работающий на Linux.</p>
+<div class="meta"><span>Активная разработка</span><span>Linux, ядро 5.10+ (io_uring); Raspberry Pi, NaPi-C</span><span>GNU GPL v3</span></div>
+<div class="links"><a href="projects/mscp-hub.html">Подробнее</a> <a href="https://github.com/SysMan-One/MSCP-Hub">Исходники и Releases (GitHub)</a></div>
+</article></div>
+<h2 id="ecosystem">Экосистема</h2>
+<div class="grid"><article class="card">
+<div><span class="tag">Сеть</span></div>
 <h3><a href="projects/broproxy.html">BroProxy</a></h3>
 <p class="one">Прокси-сервер SOCKS4/5, HTTP и HTTPS (CONNECT); один статический файл для x86, ARM и MIPS.</p>
 <div class="meta"><span>Активная разработка, выпуски по тегам</span><span>Linux: x86_64, armhf, arm64, mips, mipsel, mips64el; Raspberry Pi, OpenWrt</span><span>Apache License 2.0</span></div>
 <div class="links"><a href="projects/broproxy.html">Подробнее</a></div>
-</article></div>
-<h2 id="ecosystem">Экосистема</h2>
-<div class="grid"><article class="card">
+</article><article class="card">
 <div><span class="tag">Сеть</span> <span class="tag">вокруг BroProxy</span></div>
 <h3><a href="projects/broagent.html">BroAgent</a></h3>
 <p class="one">Агент обратного соединения для BroProxy: машина за NAT сама звонит прокси.</p>
 <div class="meta"><span>Активная разработка (в одном репозитории с BroProxy)</span><span>Linux: те же процессоры, что у BroProxy</span><span>Apache License 2.0</span></div>
 <div class="links"><a href="projects/broagent.html">Подробнее</a></div>
-</article><article class="card">
-<div><span class="tag">OpenVMS</span> <span class="tag">вокруг AlphaEmu</span></div>
-<h3><a href="projects/mscp-hub.html">MSCP-Hub</a></h3>
-<p class="one">MSCP-сервер дисков для узлов OpenVMS, работающий на Linux.</p>
-<div class="meta"><span>Активная разработка</span><span>Linux, ядро 5.10+ (io_uring); Raspberry Pi, NaPi-C</span><span>GNU GPL v3</span></div>
-<div class="links"><a href="projects/mscp-hub.html">Подробнее</a> <a href="https://github.com/SysMan-One/MSCP-Hub">Исходники и Releases (GitHub)</a></div>
 </article><article class="card">
 <div><span class="tag">OpenVMS</span> <span class="tag">вокруг AlphaEmu</span></div>
 <h3><a href="projects/yavterm.html">yaVTERM</a></h3>
