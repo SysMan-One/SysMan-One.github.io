@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#1c1b19">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f5c55"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f4f2ec"/><line x1="0" y1="0" x2="0" y2="8" stroke="#cfcbc0" stroke-width="3"/></pattern></defs>
+<rect x="0.5" y="0.5" width="879" height="389" rx="12" fill="#ffffff" stroke="#dedbd1"/>
+<text x="440" y="34.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#5f5c55">Что изображает IA64Emu</text>
+<rect x="40" y="52" width="360" height="86" rx="10" fill="#fdeadf" stroke="#f47230" stroke-width="1.8" />
+<text x="220" y="82.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#1c1b19">Процессоры Itanium 2</text>
+<text x="220" y="100.2" font-size="14" text-anchor="middle" font-weight="normal" fill="#1c1b19">Montecito / Montvale</text>
+<text x="220" y="118.4" font-size="14" text-anchor="middle" font-weight="normal" fill="#1c1b19">1–32 штуки</text>
+<rect x="420" y="52" width="200" height="86" rx="10" fill="#f1efe9" stroke="#a8a59c" stroke-width="1.4" />
+<text x="520" y="88.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#1c1b19">Память</text>
+<text x="520" y="106.2" font-size="14" text-anchor="middle" font-weight="normal" fill="#1c1b19">по настройке</text>
+<rect x="640" y="52" width="200" height="86" rx="10" fill="#f1efe9" stroke="#a8a59c" stroke-width="1.4" />
+<text x="740" y="88.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#1c1b19">Чипсет zx2 / sx2000</text>
+<text x="740" y="106.2" font-size="14" text-anchor="middle" font-weight="normal" fill="#1c1b19">с IOMMU</text>
+<line x1="40" y1="156" x2="840" y2="156" stroke="#5f5c55" stroke-width="2"/>
+<line x1="134" y1="156" x2="134" y2="172" stroke="#5f5c55" stroke-width="1.5"/>
+<rect x="40" y="172" width="188" height="84" rx="10" fill="#dcf5ee" stroke="#00b894" stroke-width="1.4" />
+<text x="134" y="196.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c1b19">Диски: SAS1068</text>
+<text x="134" y="212.9" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c1b19">или LSI 53C1030,</text>
+<text x="134" y="229.8" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c1b19">до 8 дисков, ISO</text>
+<line x1="336" y1="156" x2="336" y2="172" stroke="#5f5c55" stroke-width="1.5"/>
+<rect x="242" y="172" width="188" height="84" rx="10" fill="#f1efe9" stroke="#a8a59c" stroke-width="1.4" />
+<text x="336" y="205.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c1b19">Сеть: до 4 карт</text>
+<text x="336" y="221.9" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c1b19">Intel 82540EM</text>
+<line x1="538" y1="156" x2="538" y2="172" stroke="#5f5c55" stroke-width="1.5"/>
+<rect x="444" y="172" width="188" height="84" rx="10" fill="#f1efe9" stroke="#a8a59c" stroke-width="1.4" />
+<text x="538" y="205.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c1b19">Консоль</text>
+<text x="538" y="221.9" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c1b19">OPA0 (16550)</text>
+<line x1="740" y1="156" x2="740" y2="172" stroke="#5f5c55" stroke-width="1.5"/>
+<rect x="646" y="172" width="188" height="84" rx="10" fill="#f1efe9" stroke="#a8a59c" stroke-width="1.4" />
+<text x="740" y="205.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c1b19">USB: OHCI, EHCI,</text>
+<text x="740" y="221.9" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c1b19">клавиатура</text>
+<rect x="40" y="276" width="800" height="46" rx="10" fill="#ffffff" stroke="#1757ac" stroke-width="1.8" />
+<text x="440" y="305.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1757ac">Своя прошивка на C: EFI, SAL, PAL, FPSWA — без единой строки кода HP</text>
+<rect x="40" y="336" width="800" height="40" rx="10" fill="#f1efe9" stroke="#a8a59c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="440" y="361.0" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">Хост: Linux на x86-64 или ARM (aarch64)</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#1c1b19">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f5c55"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f4f2ec"/><line x1="0" y1="0" x2="0" y2="8" stroke="#cfcbc0" stroke-width="3"/></pattern></defs>
+<rect x="0.5" y="0.5" width="879" height="359" rx="12" fill="#ffffff" stroke="#dedbd1"/>
+<rect x="30" y="130" width="170" height="80" rx="10" fill="#fdeadf" stroke="#f47230" stroke-width="1.8" />
+<text x="115" y="176.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#1c1b19">IA64Emu</text>
+<text x="445" y="32.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#5f5c55">Эталоны</text>
+<rect x="330" y="44" width="230" height="82" rx="10" fill="#f1efe9" stroke="#a8a59c" stroke-width="1.6" />
+<text x="445" y="67.0" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#1c1b19">Симулятор Ski</text>
+<text x="445" y="85.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">каждая инструкция:</text>
+<text x="445" y="100.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">регистры и память</text>
+<path d="M200,170 C260,170 270,85 326,85" fill="none" stroke="#5f5c55" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="330" y="136" width="230" height="82" rx="10" fill="#f1efe9" stroke="#a8a59c" stroke-width="1.6" />
+<text x="445" y="159.0" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#1c1b19">Стенд QEMU (rx2660)</text>
+<text x="445" y="177.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">вызовы прошивки,</text>
+<text x="445" y="191.9" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">обращения к устройствам,</text>
+<text x="445" y="206.9" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">вехи загрузки</text>
+<path d="M200,170 C260,170 270,177 326,177" fill="none" stroke="#5f5c55" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="330" y="228" width="230" height="82" rx="10" fill="#ffffff" stroke="#1757ac" stroke-width="1.6" />
+<text x="445" y="251.0" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#1c1b19">Документация Intel (SDM)</text>
+<text x="445" y="269.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">закон: при споре</text>
+<text x="445" y="283.9" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">прав документ,</text>
+<text x="445" y="298.9" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">а не эталон</text>
+<path d="M200,170 C260,170 270,269 326,269" fill="none" stroke="#5f5c55" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="590" y="104" width="262" height="132" rx="10" fill="#dcf5ee" stroke="#00b894" stroke-width="1.6" />
+<text x="606" y="130.0" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1c1b19">0 расхождений на 230 381</text>
+<text x="606" y="146.2" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1c1b19">инструкции программы-образца</text>
+<text x="606" y="162.5" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1c1b19">и на 2,3 млн инструкций 1000</text>
+<text x="606" y="178.8" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1c1b19">сгенерированных программ;</text>
+<text x="606" y="195.0" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1c1b19">64 млн проверок арифметики с</text>
+<text x="606" y="211.2" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1c1b19">плавающей точкой</text>
+<line x1="560" y1="85" x2="588" y2="170" stroke="#a8a59c" stroke-width="1.2"/>
+<line x1="560" y1="177" x2="588" y2="170" stroke="#a8a59c" stroke-width="1.2"/>
+<line x1="560" y1="269" x2="588" y2="170" stroke="#a8a59c" stroke-width="1.2"/>
+</svg>

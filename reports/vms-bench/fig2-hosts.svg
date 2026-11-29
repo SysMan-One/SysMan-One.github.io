@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 376" width="880" height="376" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#1c1b19">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f5c55"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f4f2ec"/><line x1="0" y1="0" x2="0" y2="8" stroke="#cfcbc0" stroke-width="3"/></pattern></defs>
+<rect x="0.5" y="0.5" width="879" height="375" rx="12" fill="#ffffff" stroke="#dedbd1"/>
+<line x1="320.0" y1="20" x2="320.0" y2="276" stroke="#ebe8e0" stroke-width="1"/>
+<text x="320.0" y="294.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">0</text>
+<line x1="414.0" y1="20" x2="414.0" y2="276" stroke="#ebe8e0" stroke-width="1"/>
+<text x="414.0" y="294.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">50</text>
+<line x1="508.0" y1="20" x2="508.0" y2="276" stroke="#ebe8e0" stroke-width="1"/>
+<text x="508.0" y="294.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">100</text>
+<line x1="602.0" y1="20" x2="602.0" y2="276" stroke="#ebe8e0" stroke-width="1"/>
+<text x="602.0" y="294.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">150</text>
+<line x1="696.0" y1="20" x2="696.0" y2="276" stroke="#ebe8e0" stroke-width="1"/>
+<text x="696.0" y="294.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">200</text>
+<line x1="790.0" y1="20" x2="790.0" y2="276" stroke="#ebe8e0" stroke-width="1"/>
+<text x="790.0" y="294.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">250</text>
+<text x="30" y="43.0" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">IA64Emu: облако ARM</text>
+<text x="30" y="60.5" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">Neoverse N1, 2 ядра</text>
+<path d="M320,30 H473.544 q4,0 4,4 v22 q0,4 -4,4 H320 z" fill="#f47230"/>
+<text x="485.544" y="50.0" font-size="13.5" text-anchor="start" font-weight="bold" fill="#1c1b19">83,8 с</text>
+<text x="30" y="93.0" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">IA64Emu: сервер x86-64</text>
+<text x="30" y="110.5" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">Xeon E5-2697 v4, 21 ноя</text>
+<path d="M320,80 H505.692 q4,0 4,4 v22 q0,4 -4,4 H320 z" fill="#f47230"/>
+<text x="517.692" y="100.0" font-size="13.5" text-anchor="start" font-weight="bold" fill="#1c1b19">100,9 с</text>
+<text x="30" y="143.0" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">IA64Emu: сервер x86-64</text>
+<text x="30" y="160.6" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">Xeon E5-2697 v4, 28 ноя</text>
+<path d="M320,130 H532.952 q4,0 4,4 v22 q0,4 -4,4 H320 z" fill="#f47230"/>
+<text x="544.952" y="150.0" font-size="13.5" text-anchor="start" font-weight="bold" fill="#1c1b19">115,4 с</text>
+<text x="30" y="193.0" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">AlphaEmu, 2 процессора:</text>
+<text x="30" y="210.6" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">сервер x86-64</text>
+<path d="M320,180 H491.78 q4,0 4,4 v22 q0,4 -4,4 H320 z" fill="#257de0"/>
+<text x="503.78" y="200.0" font-size="13.5" text-anchor="start" font-weight="bold" fill="#1c1b19">93,5 с</text>
+<text x="30" y="243.0" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">AlphaEmu GS80, 2 проц.: плата</text>
+<text x="30" y="260.6" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">LX2160A, в кластере</text>
+<path d="M320,230 H705.5360000000001 q4,0 4,4 v22 q0,4 -4,4 H320 z" fill="#257de0"/>
+<text x="717.5360000000001" y="250.0" font-size="13.5" text-anchor="start" font-weight="bold" fill="#1c1b19">207,2 с</text>
+<text x="555.0" y="318.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#5f5c55">время BENCH.COM, секунды</text>
+<text x="440" y="358.0" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#1c1b19">Одни и те же эмуляторы на разных хостах</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#1c1b19">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f5c55"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f4f2ec"/><line x1="0" y1="0" x2="0" y2="8" stroke="#cfcbc0" stroke-width="3"/></pattern></defs>
+<rect x="0.5" y="0.5" width="879" height="329" rx="12" fill="#ffffff" stroke="#dedbd1"/>
+<line x1="90" y1="206.66666666666666" x2="850" y2="206.66666666666666" stroke="#ebe8e0" stroke-width="1"/>
+<text x="80" y="211.7" font-size="13" text-anchor="end" font-weight="normal" fill="#5f5c55">4</text>
+<line x1="90" y1="173.33333333333331" x2="850" y2="173.33333333333331" stroke="#ebe8e0" stroke-width="1"/>
+<text x="80" y="178.3" font-size="13" text-anchor="end" font-weight="normal" fill="#5f5c55">5</text>
+<line x1="90" y1="140.0" x2="850" y2="140.0" stroke="#ebe8e0" stroke-width="1"/>
+<text x="80" y="145.0" font-size="13" text-anchor="end" font-weight="normal" fill="#5f5c55">6</text>
+<line x1="90" y1="106.66666666666666" x2="850" y2="106.66666666666666" stroke="#ebe8e0" stroke-width="1"/>
+<text x="80" y="111.7" font-size="13" text-anchor="end" font-weight="normal" fill="#5f5c55">7</text>
+<line x1="90" y1="73.33333333333334" x2="850" y2="73.33333333333334" stroke="#ebe8e0" stroke-width="1"/>
+<text x="80" y="78.3" font-size="13" text-anchor="end" font-weight="normal" fill="#5f5c55">8</text>
+<text transform="rotate(-90 26 140)" x="26" y="140.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#5f5c55">узлов в кластере</text>
+<line x1="90" y1="173.33333333333331" x2="850" y2="173.33333333333331" stroke="#7a776f" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="846" y="193.3" font-size="13" text-anchor="end" font-weight="bold" fill="#5f5c55">кворум = 5</text>
+<text x="254.66666666666666" y="61.3" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#257de0">ANVIL</text>
+<text x="444.6666666666667" y="61.3" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#257de0">HAMMER</text>
+<text x="539.6666666666667" y="61.3" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#257de0">DELTA</text>
+<text x="634.6666666666666" y="61.3" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#257de0">SYSMAN</text>
+<path d="M90.0,73.33333333333334 L229.3,73.33333333333334 L229.3,106.66666666666666 L280.0,106.66666666666666 L280.0,73.33333333333334 L419.3,73.33333333333334 L419.3,106.66666666666666 L470.0,106.66666666666666 L470.0,73.33333333333334 L514.3,73.33333333333334 L514.3,106.66666666666666 L565.0,106.66666666666666 L565.0,73.33333333333334 L609.3,73.33333333333334 L609.3,106.66666666666666 L660.0,106.66666666666666 L660.0,73.33333333333334 L850.0,73.33333333333334" fill="none" stroke="#1757ac" stroke-width="3" stroke-linejoin="round"/>
+<line x1="90.0" y1="240" x2="90.0" y2="245" stroke="#5f5c55" stroke-width="1"/>
+<text x="90.0" y="262.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">17:00</text>
+<line x1="216.66666666666669" y1="240" x2="216.66666666666669" y2="245" stroke="#5f5c55" stroke-width="1"/>
+<text x="216.66666666666669" y="262.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">17:04</text>
+<line x1="343.33333333333337" y1="240" x2="343.33333333333337" y2="245" stroke="#5f5c55" stroke-width="1"/>
+<text x="343.33333333333337" y="262.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">17:08</text>
+<line x1="470.0" y1="240" x2="470.0" y2="245" stroke="#5f5c55" stroke-width="1"/>
+<text x="470.0" y="262.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">17:12</text>
+<line x1="596.6666666666667" y1="240" x2="596.6666666666667" y2="245" stroke="#5f5c55" stroke-width="1"/>
+<text x="596.6666666666667" y="262.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">17:16</text>
+<line x1="723.3333333333334" y1="240" x2="723.3333333333334" y2="245" stroke="#5f5c55" stroke-width="1"/>
+<text x="723.3333333333334" y="262.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">17:20</text>
+<line x1="850.0" y1="240" x2="850.0" y2="245" stroke="#5f5c55" stroke-width="1"/>
+<text x="850.0" y="262.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">17:24</text>
+<text x="470.0" y="288.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#5f5c55">время (28 ноября 2026)</text>
+<text x="440" y="312.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55" font-style="italic">Схема. Узлы обновлялись по одному; после каждого шага — снова 8 узлов, общий диск подключён на всех.</text>
+</svg>

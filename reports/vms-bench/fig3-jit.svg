@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 334" width="880" height="334" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#1c1b19">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f5c55"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f4f2ec"/><line x1="0" y1="0" x2="0" y2="8" stroke="#cfcbc0" stroke-width="3"/></pattern></defs>
+<rect x="0.5" y="0.5" width="879" height="333" rx="12" fill="#ffffff" stroke="#dedbd1"/>
+<line x1="280.0" y1="20" x2="280.0" y2="234" stroke="#ebe8e0" stroke-width="1"/>
+<text x="280.0" y="252.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">0</text>
+<line x1="374.44444444444446" y1="20" x2="374.44444444444446" y2="234" stroke="#ebe8e0" stroke-width="1"/>
+<text x="374.44444444444446" y="252.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">500</text>
+<line x1="468.8888888888889" y1="20" x2="468.8888888888889" y2="234" stroke="#ebe8e0" stroke-width="1"/>
+<text x="468.8888888888889" y="252.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">1000</text>
+<line x1="563.3333333333333" y1="20" x2="563.3333333333333" y2="234" stroke="#ebe8e0" stroke-width="1"/>
+<text x="563.3333333333333" y="252.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">1500</text>
+<line x1="657.7777777777778" y1="20" x2="657.7777777777778" y2="234" stroke="#ebe8e0" stroke-width="1"/>
+<text x="657.7777777777778" y="252.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">2000</text>
+<line x1="752.2222222222222" y1="20" x2="752.2222222222222" y2="234" stroke="#ebe8e0" stroke-width="1"/>
+<text x="752.2222222222222" y="252.0" font-size="12.5" text-anchor="middle" font-weight="normal" fill="#5f5c55">2500</text>
+<text x="30" y="44.0" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">IA64Emu на x86-64:</text>
+<text x="30" y="61.5" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">интерпретатор</text>
+<path d="M280,30 H751.2444444444445 q4,0 4,4 v24 q0,4 -4,4 H280 z" fill="#8a877e"/>
+<text x="763.2444444444445" y="51.0" font-size="13.5" text-anchor="start" font-weight="bold" fill="#1c1b19">2516 с</text>
+<text x="30" y="96.0" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">IA64Emu на x86-64:</text>
+<text x="30" y="113.5" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">транслятор</text>
+<path d="M280,82 H297.79777777777775 q4,0 4,4 v24 q0,4 -4,4 H280 z" fill="#f47230"/>
+<text x="309.79777777777775" y="103.0" font-size="13.5" text-anchor="start" font-weight="bold" fill="#1c1b19">115,4 с</text>
+<text x="30" y="148.0" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">IA64Emu на ARM N1:</text>
+<text x="30" y="165.6" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">интерпретатор</text>
+<path d="M280,134 H576.8244444444445 q4,0 4,4 v24 q0,4 -4,4 H280 z" fill="#8a877e"/>
+<text x="588.8244444444445" y="155.0" font-size="13.5" text-anchor="start" font-weight="bold" fill="#1c1b19">1592,6 с</text>
+<text x="30" y="200.0" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">IA64Emu на ARM N1:</text>
+<text x="30" y="217.6" font-size="13.5" text-anchor="start" font-weight="normal" fill="#1c1b19">транслятор</text>
+<path d="M280,186 H291.8288888888889 q4,0 4,4 v24 q0,4 -4,4 H280 z" fill="#f47230"/>
+<text x="303.8288888888889" y="207.0" font-size="13.5" text-anchor="start" font-weight="bold" fill="#1c1b19">83,8 с</text>
+<text x="535.0" y="276.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#5f5c55">время BENCH.COM, секунды</text>
+<text x="440" y="316.0" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#1c1b19">Транслятор быстрее интерпретатора в 19–22 раза</text>
+</svg>
