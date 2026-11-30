@@ -9,6 +9,14 @@
 <link rel="alternate" hreflang="ru" href="../projects/vbackup.html">
 <link rel="alternate" hreflang="en" href="../en/projects/vbackup.html">
 <link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var k="site-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(c!="ru"&&c!="en"){c="en";var l=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+for(var i=0;i<l.length;i++){var p=String(l[i]).toLowerCase().slice(0,2);if(p=="ru"||p=="en"){c=p;break}if(p=="uk"||p=="be"||p=="kk"){c="ru";break}}}
+if(c!="ru")location.replace("../en/projects/vbackup.html"+location.search+location.hash);
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.lang");
+if(a)try{localStorage.setItem(k,a.getAttribute("hreflang"))}catch(e){}})})();
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -40,6 +48,6 @@ vbackup /backup/rrl.bck /tmp/restore</code></pre>
 <h2>Исходники и ссылки</h2><ul><li><a href="https://github.com/SysMan-One/vBACKUP">Исходники (GitHub)</a></li><li><a href="https://codeberg.org/SysManOne/vBACKUP">Исходники (Codeberg)</a></li><li><a href="https://gitlab.com/SysMan-One/vbackup">Исходники (GitLab)</a></li></ul>
 
 </main>
-<footer><div class="wrap">Freeware-проекты StarLet Squad и Ruslan R. Laishev (AKA: BadAss SysMan). Все названия продуктов принадлежат их владельцам. <a href="../about.html">Условия и обратная связь</a>.</div></footer>
+<footer><div class="wrap">Freeware-проекты StarLet Squad и Ruslan R. Laishev (AKA: BadAss SysMan). Все названия продуктов принадлежат их владельцам. <a href="../about.html">Условия и обратная связь</a>, почта: <a href="mailto:zator@yandex.ru">zator@yandex.ru</a>.</div></footer>
 </body>
 </html>

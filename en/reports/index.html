@@ -9,6 +9,14 @@
 <link rel="alternate" hreflang="ru" href="../../reports/index.html">
 <link rel="alternate" hreflang="en" href="../../en/reports/index.html">
 <link rel="stylesheet" href="../../assets/style.css">
+<script>
+(function(){var k="site-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(c!="ru"&&c!="en"){c="en";var l=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+for(var i=0;i<l.length;i++){var p=String(l[i]).toLowerCase().slice(0,2);if(p=="ru"||p=="en"){c=p;break}if(p=="uk"||p=="be"||p=="kk"){c="ru";break}}}
+if(c!="en")location.replace("../../reports/index.html"+location.search+location.hash);
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.lang");
+if(a)try{localStorage.setItem(k,a.getAttribute("hreflang"))}catch(e){}})})();
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -29,6 +37,6 @@
 <div class="links"><a href="vms-cluster-8/index.html">Read</a><a href="../../reports/vms-cluster-8/vms-cluster-8-en.pdf">PDF</a><a href="../../reports/vms-cluster-8/vms-cluster-8-en.md">Markdown</a></div>
 <div class="meta"><span>29 November 2026</span></div></div></div>
 </main>
-<footer><div class="wrap">Freeware projects of StarLet Squad and Ruslan R. Laishev (AKA: BadAss SysMan). All product names belong to their owners. <a href="../../en/about.html">Terms and feedback</a>.</div></footer>
+<footer><div class="wrap">Freeware projects of StarLet Squad and Ruslan R. Laishev (AKA: BadAss SysMan). All product names belong to their owners. <a href="../../en/about.html">Terms and feedback</a>, mail: <a href="mailto:zator@yandex.ru">zator@yandex.ru</a>.</div></footer>
 </body>
 </html>
