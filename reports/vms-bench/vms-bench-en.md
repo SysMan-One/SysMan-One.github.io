@@ -10,7 +10,7 @@ We measured how fast OpenVMS runs on our emulators, using the same set of tests 
 - **A cloud ARM server** with two cores ran the same set on IA64Emu in 83.8 seconds, faster than our 2016 x86-64 test server.
 - **The translator** (which converts guest code into host instructions on the fly) speeds up IA64Emu by 19–22 times compared with instruction-by-instruction decoding.
 - **AlphaEmu against es40**, a well-known open-source Alpha emulator: in September 2026, on the same disk and the same host, AlphaEmu was 2.5 times faster on computation and 1.5 times faster at boot.
-- **On MIPS** AlphaEmu passed the whole test set, so far under software emulation of MIPS on x86-64, so its figure (1,322 seconds) is a baseline, not the speed of a real MIPS processor.
+- **On MIPS** both emulators passed the whole test set, so far under software emulation of MIPS on x86-64, so their figures (AlphaEmu 1,322 seconds, IA64Emu 26,081 seconds) are a baseline, not the speed of a real MIPS processor.
 - **This report does not compare against real AlphaServer and Integrity machines**, because we do not have them. We publish the test so that owners of real servers can run it and send us their figures.
 
 ## How we measured
@@ -118,6 +118,22 @@ On 29 November AlphaEmu passed BENCH.COM for the first time in a build for 64-bi
 
 OpenVMS booted to the login prompt in 293 seconds. The test set took 14–15 times longer than on x86-64 (85.5–93.5 seconds), but the figure reflects double emulation (Alpha inside MIPS inside x86-64), not the speed of a real MIPS processor. What matters is that the emulator works correctly on MIPS, from boot to a clean shutdown. We keep the figure as a baseline; a measurement on a real MIPS board is still ahead.
 
+On 29–30 November IA64Emu passed BENCH.COM on MIPS too: also under QEMU in user mode, on the same server, interpreter only; the imitated machine is an HP Integrity server with 1 processor, OpenVMS I64 V8.4. One run.
+
+| Test | Seconds |
+|---|---|
+| dcl_loop_200k | 12,006.2 |
+| dcl_string_50k | 5,438.0 |
+| sort | 3,728.2 |
+| search | 1,434.4 |
+| copy | 30.4 |
+| differences | 2,550.6 |
+| backup_save | 417.2 |
+| create_delete_500 | 475.7 |
+| **Total** | **26,080.8** |
+
+The whole run from power-on to shutdown took 8 hours 21 minutes, the tests 7 hours 15 minutes of it. The interpreter ran about 1 million bundles a second, 6 times fewer than on x86-64 without QEMU. That is 10 times longer than the IA64Emu interpreter on x86-64 (2,516 seconds) and 226 times longer than the translator (115.4 seconds). As with AlphaEmu, this is the speed of double emulation, not of a real MIPS; what matters is that IA64Emu also works correctly on MIPS from boot to shutdown.
+
 ## AlphaEmu against es40
 
 es40 is a well-known open-source emulator of the AlphaServer ES40. Comparison of 30 September 2026: the same disk, the same host, 1 processor, one after another.
@@ -166,7 +182,7 @@ On AlphaEmu TCPware writes over the network one and a half times faster and read
 - **Repeats.** Some measurements are a single run; where there are repeats, the spread is given.
 - **Modern x86-64 servers.** The test server dates from 2016; on newer processors the result will be better, but by how much has not been measured.
 - **New ARM boards.** The next measurement is on boards of the new ARMv9 generation, for example the Orange Pi 6 Plus with the CIX P1 processor (12 Cortex-A720 and A520 cores), which are noticeably faster than the Cortex-A72.
-- **Real MIPS.** The AlphaEmu build for MIPS has been checked only under software emulation of MIPS; its speed on a real MIPS board has not been measured.
+- **Real MIPS.** The AlphaEmu and IA64Emu builds for MIPS have been checked only under software emulation of MIPS; their speed on a real MIPS board has not been measured.
 - **Power consumption** during the tests was not measured.
 - **Application load.** BENCH.COM is a synthetic test. The next step is Oracle Rdb database tests on the machines of the cluster.
 
