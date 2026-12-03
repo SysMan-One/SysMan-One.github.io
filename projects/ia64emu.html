@@ -31,17 +31,17 @@ if(a)try{localStorage.setItem(k,a.getAttribute("hreflang"))}catch(e){}})})();
 <p>Эмулятор сервера HP Integrity (Itanium 2): OpenVMS I64 V8.4 загружается без изменений.</p>
 </section>
 <table>
-<tr><th>Версия</th><td>X.01-05 (1.5.0)</td></tr>
+<tr><th>Версия</th><td>X.01-07 (1.7.0)</td></tr>
 <tr><th>Статус</th><td>Активная разработка</td></tr>
 <tr><th>Платформы</th><td>Linux x86-64 и AArch64 (с JIT на обоих), glibc 2.34 и новее</td></tr>
 <tr><th>Лицензия</th><td>Freeware для некоммерческого использования (EULA), только двоичные комплекты</td></tr>
 <tr><th>Для кого</th><td>Тем, кто хочет запускать OpenVMS I64 без железа Itanium: энтузиастам, разработчикам и сопровождающим старого ПО.</td></tr>
 </table>
-<h2>Что это</h2><p>IA64Emu - системный эмулятор сервера HP Integrity с процессорами Intel Itanium 2, написанный на C. OpenVMS I64 V8.4 загружается и работает на нём без изменений; установка с собственного образа DVD (ISO) на пустой диск тоже работает.</p><p>Прошивка (EFI, SAL, PAL, FPSWA) - собственная, написана на C: прошивка HP или Intel не нужна и не поставляется.</p><p>Смоделированы: машины rx2660 и rx8640 (1-4 ячейки), от 1 до 32 процессоров Itanium 2 (9040, 9140M/N, 9150M/N), диски на LSI SAS1068 или LSI 53C1030 (до 8), привод CD/DVD для ISO-файлов, до четырёх сетевых адаптеров Intel 82540EM, консоль OPA0 на TCP, USB. Есть контрольные точки, VMScluster вместе с узлами AlphaEmu и транслятор гостевого кода (JIT), включённый по умолчанию.</p>
+<h2>Что это</h2><p>IA64Emu - системный эмулятор сервера HP Integrity с процессорами Intel Itanium 2, написанный на C. OpenVMS I64 V8.4 загружается и работает на нём без изменений; установка с собственного образа DVD (ISO) на пустой диск тоже работает.</p><p>Прошивка (EFI, SAL, PAL, FPSWA) - собственная, написана на C: прошивка HP или Intel не нужна и не поставляется.</p><p>Смоделированы: машины rx2660 и rx8640 (1-4 ячейки), от 1 до 32 процессоров Itanium 2 (9040, 9140M/N, 9150M/N), диски на LSI SAS1068 или LSI 53C1030 (до 8), привод CD/DVD для ISO-файлов, сетевой адаптер Broadcom BCM5704 настоящей rx2660 с двумя портами (по умолчанию) или до четырёх Intel 82540EM, консоль OPA0 на TCP, USB. Есть контрольные точки, VMScluster вместе с узлами AlphaEmu и транслятор гостевого кода (JIT), включённый по умолчанию.</p>
 <h2>Зачем</h2><p>Сохранить работоспособными системы на OpenVMS I64, когда серверы Integrity кончились. Проект не связан с HPE, VMS Software или Intel; OpenVMS, её носители и лицензии (PAK) пользователь получает у их владельцев сам.</p>
 <h2>Quick start <small class="tag">Установка и запуск (от root)</small></h2>
-<pre><code>sha256sum -c IA64Emu-X.01-05-x86_64.tar.gz.sha256      # на AArch64 - aarch64 вместо x86_64
-tar xzf IA64Emu-X.01-05-x86_64.tar.gz &amp;&amp; cd IA64Emu-X.01-05-x86_64
+<pre><code>sha256sum -c IA64Emu-X.01-07-x86_64.tar.gz.sha256      # на AArch64 - aarch64 вместо x86_64
+tar xzf IA64Emu-X.01-07-x86_64.tar.gz &amp;&amp; cd IA64Emu-X.01-07-x86_64
 ./install.sh                                            # в /opt/ia64emu
 cp /opt/ia64emu/samples/ia64emu.cfg /srv/i64/i64.cfg    # disk.0 = ваш образ диска OpenVMS I64 V8.4
 /opt/ia64emu/bin/yaia64emu /srv/i64/i64.cfg 2&gt;/srv/i64/i64.log &amp;

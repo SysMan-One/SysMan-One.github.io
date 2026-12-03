@@ -31,17 +31,17 @@ if(a)try{localStorage.setItem(k,a.getAttribute("hreflang"))}catch(e){}})})();
 <p>An HP Integrity (Itanium 2) server emulator: OpenVMS I64 V8.4 boots unmodified.</p>
 </section>
 <table>
-<tr><th>Version</th><td>X.01-05 (1.5.0)</td></tr>
+<tr><th>Version</th><td>X.01-07 (1.7.0)</td></tr>
 <tr><th>Status</th><td>Active development</td></tr>
 <tr><th>Platforms</th><td>Linux x86-64 and AArch64 (JIT on both), glibc 2.34 or later</td></tr>
 <tr><th>Licence</th><td>Freeware for non-commercial use (EULA), binary kits only</td></tr>
 <tr><th>For whom</th><td>Those who want to run OpenVMS I64 without Itanium hardware: enthusiasts, developers and the keepers of legacy software.</td></tr>
 </table>
-<h2>What it is</h2><p>IA64Emu is a system emulator of an HP Integrity server with Intel Itanium 2 processors, written in C. OpenVMS I64 V8.4 boots and runs on it unmodified; installing from your own DVD image (ISO) onto an empty disk works too.</p><p>The firmware (EFI, SAL, PAL, FPSWA) is its own, written in C: no HP or Intel firmware is needed or shipped.</p><p>Modelled: the rx2660 and rx8640 (1-4 cells) machines, 1 to 32 Itanium 2 processors (9040, 9140M/N, 9150M/N), disks on an LSI SAS1068 or LSI 53C1030 (up to 8), a CD/DVD drive for ISO files, up to four Intel 82540EM network adapters, the OPA0 console on TCP, USB. There are checkpoints, a VMScluster together with AlphaEmu nodes and a guest code translator (JIT), on by default.</p>
+<h2>What it is</h2><p>IA64Emu is a system emulator of an HP Integrity server with Intel Itanium 2 processors, written in C. OpenVMS I64 V8.4 boots and runs on it unmodified; installing from your own DVD image (ISO) onto an empty disk works too.</p><p>The firmware (EFI, SAL, PAL, FPSWA) is its own, written in C: no HP or Intel firmware is needed or shipped.</p><p>Modelled: the rx2660 and rx8640 (1-4 cells) machines, 1 to 32 Itanium 2 processors (9040, 9140M/N, 9150M/N), disks on an LSI SAS1068 or LSI 53C1030 (up to 8), a CD/DVD drive for ISO files, the two-port Broadcom BCM5704 network adapter of a real rx2660 (the default) or up to four Intel 82540EM, the OPA0 console on TCP, USB. There are checkpoints, a VMScluster together with AlphaEmu nodes and a guest code translator (JIT), on by default.</p>
 <h2>Why</h2><p>To keep OpenVMS I64 systems running when the Integrity servers are gone. The project is not affiliated with HPE, VMS Software or Intel; OpenVMS, its media and licences (PAKs) are obtained by the user from their owners.</p>
 <h2>Quick start <small class="tag">Install and run (as root)</small></h2>
-<pre><code>sha256sum -c IA64Emu-X.01-05-x86_64.tar.gz.sha256      # on AArch64 - aarch64 in place of x86_64
-tar xzf IA64Emu-X.01-05-x86_64.tar.gz &amp;&amp; cd IA64Emu-X.01-05-x86_64
+<pre><code>sha256sum -c IA64Emu-X.01-07-x86_64.tar.gz.sha256      # on AArch64 - aarch64 in place of x86_64
+tar xzf IA64Emu-X.01-07-x86_64.tar.gz &amp;&amp; cd IA64Emu-X.01-07-x86_64
 ./install.sh                                            # into /opt/ia64emu
 cp /opt/ia64emu/samples/ia64emu.cfg /srv/i64/i64.cfg    # disk.0 = your OpenVMS I64 V8.4 disk image
 /opt/ia64emu/bin/yaia64emu /srv/i64/i64.cfg 2&gt;/srv/i64/i64.log &amp;

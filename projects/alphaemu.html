@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Эмулятор DEC AlphaServer ES40: OpenVMS V8.3 Alpha загружается без изменений.">
+<meta name="description" content="Эмулятор DEC AlphaServer ES40 и GS80: OpenVMS V8.3 Alpha загружается без изменений.">
 <title>AlphaEmu - StarLet Squad</title>
 <link rel="alternate" hreflang="ru" href="../projects/alphaemu.html">
 <link rel="alternate" hreflang="en" href="../en/projects/alphaemu.html">
@@ -28,23 +28,24 @@ if(a)try{localStorage.setItem(k,a.getAttribute("hreflang"))}catch(e){}})})();
 <section class="hero" style="padding-top:20px">
 <div><span class="tag flagt">флагман</span> <span class="tag">Эмуляция</span></div>
 <h1>AlphaEmu</h1>
-<p>Эмулятор DEC AlphaServer ES40: OpenVMS V8.3 Alpha загружается без изменений.</p>
+<p>Эмулятор DEC AlphaServer ES40 и GS80: OpenVMS V8.3 Alpha загружается без изменений.</p>
 </section>
 <table>
-<tr><th>Версия</th><td>1.00.56</td></tr>
+<tr><th>Версия</th><td>1.01.04</td></tr>
 <tr><th>Статус</th><td>Активная разработка</td></tr>
-<tr><th>Платформы</th><td>Linux x86-64 (с JIT); aarch64 (интерпретатор)</td></tr>
+<tr><th>Платформы</th><td>Linux x86-64 и aarch64 (JIT на обоих)</td></tr>
 <tr><th>Лицензия</th><td>Freeware для некоммерческого использования (EULA), только двоичные комплекты</td></tr>
 <tr><th>Для кого</th><td>Тем, кто хочет запускать OpenVMS Alpha без железа: энтузиастам, разработчикам и сопровождающим старого ПО.</td></tr>
 </table>
-<h2>Что это</h2><p>AlphaEmu - системный эмулятор DEC Alpha EV6 (21264) с чипсетом Tsunami 21272, написанный на C. OpenVMS V8.3 Alpha загружается на нём без изменений: с диска IDE или SCSI, с компакт-диска, по сети (MOP). Гость работает в сети, в VMScluster, с DECwindows, на одном-четырёх процессорах.</p><p>Прошивка DEC не нужна: по умолчанию машину ведут собственная консоль эмулятора (приглашение P00&gt;&gt;&gt;) и собственный PALcode OpenVMS, написанный на C. Консоль SRM остаётся как вариант.</p><p>Смоделированы: IDE и SCSI-диски (NCR 53C810, QLogic ISP1040), лента TZ89, сетевые адаптеры DE500, Intel 82540EM и DEGXA-TA. Есть чекпойнты всей машины, SMP с потоком хоста на каждый vCPU и JIT гостевого кода в x86-64.</p>
+<h2>Что это</h2><p>AlphaEmu - системный эмулятор DEC Alpha EV6 (21264) с чипсетом Tsunami 21272, написанный на C. OpenVMS V8.3 Alpha загружается на нём без изменений: с диска IDE или SCSI, с компакт-диска, по сети (MOP). Гость работает в сети, в VMScluster, с DECwindows, на одном-четырёх процессорах.</p><p>С ключом system.model = gs80 та же машина видна OpenVMS как AlphaServer GS80 (Wildfire): до восьми процессоров в двух QBB, память поровну по QBB, RAD в OpenVMS (RAD_SUPPORT 207, с копией кода системы в каждом RAD). Системный диск GS80 - на SCSI-адаптере ISP1040; образ диска ES40 загружается на GS80 без изменений.</p><p>Прошивка DEC не нужна: по умолчанию машину ведут собственная консоль эмулятора (приглашение P00&gt;&gt;&gt;) и собственный PALcode OpenVMS, написанный на C. Консоль SRM остаётся как вариант.</p><p>Смоделированы: IDE и SCSI-диски на QLogic ISP1040 (образы-файлы или блочные устройства хоста, в том числе со сквозной передачей SCSI-команд), адаптер Fibre Channel QLogic ISP2312 с дисками $1$DGAn:, сетевые адаптеры DE500, Intel 82540EM и DEGXA-TA; в сборке разработчиков - ещё NCR 53C810 и лента TZ89 (в двоичные комплекты они не входят). Есть чекпойнты всей машины, SMP с потоком хоста на каждый vCPU и JIT гостевого кода в x86-64 и aarch64.</p>
 <h2>Зачем</h2><p>Сохранить работоспособными системы на OpenVMS, когда железо кончилось. Эмулятор написан независимо, для совместимости: в нём нет кода OpenVMS, консоли SRM и PALcode DEC. Дистрибутив OpenVMS и лицензии на него пользователь получает у их владельцев сам.</p>
-<h2>Quick start <small class="tag">Сборка и запуск</small></h2>
-<pre><code>make                 # нужен установленный StarLet (/usr/local; иначе make STARLET=&lt;prefix&gt;)
-make test            # конформанс-тесты модулей, без ROM и дисков
-taskset -c &lt;ядро&gt; ./alphaemu tools/alphaemu-native.cfg
-telnet 127.0.0.1 4021    # консоль OPA0, если console.port = 4021</code></pre>
-<p class="src">Источник: AlphaEmu/README.md; ключи конфигурации - в User&#x27;s Guide (doc/alphaemu_users_guide.md)</p>
+<h2>Quick start <small class="tag">Установка и запуск</small></h2>
+<pre><code>sha256sum -c alphaemu-&lt;ver&gt;-&lt;arch&gt;.tar.gz.sha256
+tar xzf alphaemu-&lt;ver&gt;-&lt;arch&gt;.tar.gz &amp;&amp; cd alphaemu-&lt;ver&gt;-&lt;arch&gt;
+cp samples/alphaemu-native.cfg /полный/путь/alphaemu.cfg   # пути к образам дисков, TAP
+./alphaemu /полный/путь/alphaemu.cfg
+P00&gt;&gt;&gt; boot dka0                    # системный диск, isp.disk0</code></pre>
+<p class="src">Источник: yaAlphaEmu/README.md; ключи конфигурации - в User&#x27;s Guide (alphaemu_users_guide.pdf в комплекте)</p>
 <h2>Скачать</h2><p>Двоичные комплекты для Linux x86_64 и aarch64 (.tar.gz, .sha256, подпись minisign) - в <a href="https://github.com/SysMan-One/yaAlphaEmu/releases">Releases на GitHub</a>; выпуски до 1.00.53 есть и на GitLab.</p>
 <h2>Исходники и ссылки</h2><ul><li><a href="https://github.com/SysMan-One/yaAlphaEmu">Комплекты и Releases (GitHub)</a></li><li><a href="https://github.com/SysMan-One/yaAlphaEmu/releases">Releases</a></li><li><a href="https://gitlab.com/SysMan-One/yaAlphaEmu">Комплекты (GitLab)</a></li></ul>
 
