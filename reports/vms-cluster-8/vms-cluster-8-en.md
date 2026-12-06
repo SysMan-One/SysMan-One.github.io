@@ -207,6 +207,16 @@ We separately checked the behavior when the connection is lost:
 - **a node's network disappeared for 10 seconds**: the node remained a member of the cluster; OpenVMS reported the loss and the restoration of the connection, and work continued without errors;
 - **a node's network disappeared for 90 seconds**: after the set time limit the cluster removed this node and continued to work. The cut-off node itself, left alone without a quorum, **did not write to the shared disk**, and when the connection returned it terminated abnormally and restarted, after which it joined the cluster again. This is exactly how OpenVMS protects itself against a "split" of the cluster. The data of this node written before the break turned out to be intact.
 
+### 6. Does a real database shared by several nodes work?
+
+On 6 December we ran a smoke test on the cluster with the Oracle Rdb 7.2 database, the same database system on which many OpenVMS application systems still run. This is not a performance measurement: a stand of inexpensive ARM boards is not meant for that, and speed figures mean nothing here. The goal was different: to make sure that the database mechanisms that depend on the cluster work correctly on emulators.
+
+The database was kept on the shared disk of the cluster and was opened at the same time by all four Alpha nodes. (On the Itanium nodes with OpenVMS V8.4 the Rdb version we have, 7.2.4, does not start: it needs V8.3 or a newer Rdb release. This is a limitation of that version of the database system, not of the emulator.)
+
+- **Simultaneous writing from four nodes.** Each node wrote its own rows in batches, one transaction per batch. In the first run the nodes competed for the same internal record of the database, and Rdb correctly detected a deadlock between different machines: it rejected the transaction of one side while the other continued. Exactly what had been committed was written. In the second run the nodes took a shared table lock and waited for each other through the cluster lock manager: 4 nodes × 1000 rows = 4000 rows, not a single error, and the database structure check (RMU/VERIFY) found nothing.
+- **Sudden death of a node in the middle of a transaction.** On node SYSMAN we opened a transaction, wrote 300 rows and did not commit them, and then "pulled the plug": the emulator of that node was stopped instantly. After 26 seconds the cluster removed the node, and Rdb on the remaining nodes automatically rolled back its uncommitted work: the 300 rows disappeared, all 4000 committed rows stayed in place, the database accepted new writes at once, and the structure check was clean. The node was then booted again and rejoined the cluster.
+- **What the test found.** On the first attempt the rollback failed: the rollback journal of the dead process was kept in the private system directory of the failed node, which the other nodes cannot see, and Rdb closed the database. This is a known configuration mistake of Rdb in a cluster, not an emulator fault: the journals must be on a disk that all nodes can reach (the logical name RDMS$RUJ). After the journals were moved to the shared disk, a repeat of the same scenario passed cleanly. A good example of why such checks are needed before moving a real system.
+
 ## Updating the "hardware" without stopping
 
 After the main tests the cluster kept running, and over four days (26–29 November) we updated the emulator on all the Alpha nodes four times, installing new versions of AlphaEmu with fixes and improvements. For the guest system this is equivalent to replacing the server with a new one.
@@ -249,7 +259,7 @@ Emulation has an important advantage over hardware here: a rare failure can be r
 ## Limitations and honest reservations
 
 - The tests were carried out on OpenVMS Alpha V8.3 and OpenVMS I64 V8.4. Other versions were not tested on this stand.
-- The load was a test load: copying, checking, sorting, a shared log. Real application systems with their own databases are tested separately, on a copy of the customer's system.
+- The load was a test load: copying, checking, sorting, a shared log, a smoke test with Oracle Rdb. Real application systems with their own databases are tested separately, on a copy of the customer's system.
 - The ARM boards on the stand are inexpensive and not the fastest. On modern x86 servers the emulator runs noticeably faster; a comparison of speeds is the subject of a separate report.
 - The emulator does not replace the licenses for OpenVMS and its software products: they must be obtained from the rights holder on the usual terms.
 - The fix of the hang in the USB driver was checked with hundreds of boots (0 hangs in 158 against 1 in 160 without it), but that is not yet a proof; for servers we still advise switching USB off.
@@ -258,7 +268,7 @@ Emulation has an important advantage over hardware here: a rare failure can be r
 
 ## What next
 
-- Oracle Rdb database tests on the machines of the cluster, to see how all of this works under a real application load with a database shared by the Alpha and Itanium nodes.
+- Oracle Rdb on the Itanium nodes (needs Rdb release 7.3 or newer) and longer runs with the database: the smoke test on the Alpha nodes has already passed (part 6 of the test program).
 - An overnight run: eight hours of continuous load with failures on a schedule, to gather statistics on rare events.
 - A model of the Fibre Channel adapter (QLogic ISP2312) for AlphaEmu, for systems that keep their data in storage area networks.
 - Larger clusters and heavier application loads.
