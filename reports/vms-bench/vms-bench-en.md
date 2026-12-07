@@ -176,6 +176,16 @@ Both common TCP/IP stacks for OpenVMS work on the emulators: HP TCP/IP Services 
 
 On AlphaEmu TCPware writes over the network one and a half times faster and reads 8% faster. On QEMU the difference between the stacks is within the spread: there everything is limited by the speed of the emulator itself.
 
+### Oracle Rdb over TCPware (a smoke test)
+
+On 7 December 2026 we checked on the same working node whether network access to an Oracle Rdb database works over TCPware. This is a check that things work, not a speed measurement. Oracle Rdb 7.2-4 and Oracle SQL/Services 7.3 were installed. According to Oracle's documentation, both were tested only with HP TCP/IP Services; with other compatible stacks they "may function correctly".
+
+- **Remote access to an Rdb database over TCP.** The Rdb installation can register its network service (port 611) only in HP TCP/IP Services. In TCPware it was added by hand: one NETCU command and a line in the services file. After that 4 clients ran 12 transactions of 200 rows each over TCP at the same time. No errors, the sums match, the database structure check (RMU/VERIFY) found nothing; the server rejects a wrong password.
+- **Oracle SQL/Services 7.3**, through which clients on other platforms reach Rdb, listens on its ports through TCPware. Its standard check (IVP) over TCP passed.
+- All of this starts when the system boots; after a reboot both checks were repeated with the same result.
+
+A caveat: the clients ran on the same node. The connections went through the TCPware stack in both directions, but not over an external network.
+
 ## What was not measured
 
 - **Real machines.** We cannot compare the emulators with real AlphaServer and Integrity machines, because we do not have them. The BENCH.COM procedure is attached to the report (link below); we will be grateful to owners of real servers for their figures.
@@ -184,7 +194,7 @@ On AlphaEmu TCPware writes over the network one and a half times faster and read
 - **New ARM boards.** The next measurement is on boards of the new ARMv9 generation, for example the Orange Pi 6 Plus with the CIX P1 processor (12 Cortex-A720 and A520 cores), which are noticeably faster than the Cortex-A72.
 - **Real MIPS.** The AlphaEmu and IA64Emu builds for MIPS have been checked only under software emulation of MIPS; their speed on a real MIPS board has not been measured.
 - **Power consumption** during the tests was not measured.
-- **Application load.** BENCH.COM is a synthetic test. The next step is Oracle Rdb database tests on the machines of the cluster.
+- **Application load.** BENCH.COM is a synthetic test. With Oracle Rdb only smoke tests have been run so far (on the cluster, in the report on the eight-node cluster; over TCPware, above); database speed was not measured.
 
 ## How to repeat
 
